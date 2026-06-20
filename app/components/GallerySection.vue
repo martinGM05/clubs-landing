@@ -59,7 +59,7 @@ onMounted(async () => {
           class="gallery-item group relative w-full overflow-hidden block cursor-zoom-in"
           @click="openLightbox(image.src)"
         >
-          <NuxtImg
+          <img
             :src="image.src"
             :alt="image.alt"
             class="w-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -100,7 +100,7 @@ onMounted(async () => {
           >
             <Icon name="lucide:x" class="w-6 h-6" />
           </button>
-          <NuxtImg
+          <img
             :src="selected"
             alt="Imagen ampliada"
             class="max-w-full max-h-[85vh] object-contain"

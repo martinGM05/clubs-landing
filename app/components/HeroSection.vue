@@ -34,7 +34,7 @@ onMounted(async () => {
   >
     <!-- Imagen de fondo -->
     <div class="absolute inset-0">
-      <NuxtImg
+      <img
         :src="club.hero.image"
         :alt="club.name"
         class="w-full h-full object-cover"

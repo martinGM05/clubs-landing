@@ -50,7 +50,7 @@ onMounted(async () => {
         >
           <!-- Imagen -->
           <div class="relative aspect-[4/3] overflow-hidden">
-            <NuxtImg
+            <img
               :src="sport.image"
               :alt="sport.name"
               class="w-full h-full object-cover"

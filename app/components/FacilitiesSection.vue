@@ -51,7 +51,7 @@ useIntersectionObserver(
         >
           <!-- Imagen -->
           <div class="relative h-52 overflow-hidden">
-            <NuxtImg
+            <img
               :src="facility.image"
               :alt="facility.name"
               class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"

@@ -11,15 +11,10 @@ export default defineNuxtConfig({
 
   css: ['~/assets/css/main.css'],
 
-  image: {
-    domains: ['images.unsplash.com'],
-  },
-
   modules: [
     '@nuxt/eslint',
     '@nuxt/fonts',
     '@nuxt/icon',
-    '@nuxt/image',
     'nuxt-seo-utils'
   ]
 })
